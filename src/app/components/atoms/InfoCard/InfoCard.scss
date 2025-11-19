@@ -1,0 +1,48 @@
+@import 'src/styles/index';
+
+.info-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: $white;
+  border-radius: 16px;
+  border: 1px solid $border-color;
+  padding: 24px;
+  box-shadow: $box-shadow;
+  font-family: $font-family-primary;
+  color: $secondary-500;
+
+  &_danger {
+    background-color: $danger-opacity-16;
+    color: $danger-500;
+  }
+
+  &_warning {
+    background-color: $warning-opacity-16;
+    color: $warning-500;
+  }
+
+  &_success {
+    background-color: $success-opacity-16;
+    color: $success-500;
+  }
+
+  &__title {
+    font-size: 20px;
+    font-weight: 600;
+    color: $primary-500;
+    line-height: 1.5;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__text {
+    line-height: 1.6;
+    font-size: 16px;
+  }
+
+}

@@ -1,0 +1,40 @@
+@import 'src/styles/index';
+
+.badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 6px;
+  color: $black;
+  max-width: max-content;
+  font-family: $font-family-primary;
+
+  &_primary {
+    background: $primary-500;
+    color: $white;
+  }
+
+  &_secondary {
+    background-color: $secondary-opacity-16;
+    color: $secondary-500;
+  }
+
+  &_success {
+    background-color: $success-opacity-16;
+    color: $primary-500;
+    border: 1px solid $success-500;
+  }
+
+  &_danger {
+    background-color: $danger-opacity-16;
+    color: $primary-500;
+    border: 1px solid $danger-500;
+  }
+
+  &_warning {
+    background-color: $warning-opacity-16;
+    color: $primary-500;
+    border: 1px solid $warning-500;
+  }
+}

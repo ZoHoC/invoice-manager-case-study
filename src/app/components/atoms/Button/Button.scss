@@ -1,0 +1,88 @@
+@import 'src/styles/index';
+
+.button {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+
+  outline: none;
+  padding: 0 20px;
+  border-radius: 8px;
+  font-family: $font-family-primary;
+  color: $white;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.43px;
+  width: 100%;
+  height: 38px;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  background-color: var(--button-color, $primary-500);
+  border: 1px solid transparent;
+  max-width: max-content;
+  @include disable-user-select;
+
+  &:hover {
+    cursor: pointer;
+    background-color: var(--button-color-hover, $primary-600);
+  }
+
+  &:disabled {
+    pointer-events: none;
+    opacity: 0.65;
+  }
+
+  &__icon-container {
+    display: flex;
+    align-items: center;
+
+    svg {
+      width: 16px;
+      height: 16px;
+      color: var(--button-color, $white);
+    }
+
+    &_filled {
+      svg {
+        color: $white;
+      }
+    }
+  }
+
+  &_version_primary {
+    --button-color: #{$primary-500};
+    --button-color-hover: #{$primary-600};
+    --button-color-active: #{$primary-700};
+    --button-color-opacity-16: #{$primary-opacity-16};
+  }
+
+  &_version_danger {
+    --button-color: #{$danger-500};
+    --button-color-hover: #{$danger-600};
+    --button-color-active: #{$danger-700};
+    --button-color-opacity-16: #{$danger-opacity-16};
+  }
+
+  &_type_outline {
+    border: 1px solid var(--button-color, $primary-500);
+    color: var(--button-color, $primary-500);
+    background: transparent;
+
+    &:hover,
+    &:active,
+    &:focus {
+      background-color: var(--button-color-opacity-16, $primary-opacity-16);
+    }
+  }
+
+  &_type_outline-borderless {
+    color: var(--button-color, $primary-500);
+    background: transparent;
+
+    &:hover,
+    &:active,
+    &:focus {
+      background-color: var(--button-color-opacity-16, $primary-opacity-16);
+    }
+  }
+}

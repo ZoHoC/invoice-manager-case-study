@@ -1,0 +1,47 @@
+$gray: #6b7280;
+$white: #ffffff;
+$black: #111827;
+$blue: #325d9f;
+$green: #28c76f;
+$yellow: #ff9f43;
+$red: #ea5455;
+
+$border-color: #e5e7eb;
+$box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+
+/* primary */
+$primary-500: $black;
+$primary-600: lighten($primary-500, 25%);
+$primary-700: lighten($primary-500, 40%);
+$primary-opacity-16: rgba($primary-500, 0.16);
+
+
+/* secondary */
+$secondary-500: $gray;
+$secondary-600: darken($secondary-500, 8%);
+$secondary-700: darken($secondary-500, 16%);
+$secondary-opacity-16: rgba($secondary-500, 0.16);
+
+/* success */
+$success-500: $green;
+$success-600: darken($success-500, 8%);
+$success-700: darken($success-500, 16%);
+$success-opacity-16: rgba($success-500, 0.16);
+
+/* danger */
+$danger-500: $red;
+$danger-600: darken($danger-500, 8%);
+$danger-700: darken($danger-500, 16%);
+$danger-opacity-16: rgba($danger-500, 0.16);
+
+/* warning */
+$warning-500: $yellow;
+$warning-600: darken($warning-500, 8%);
+$warning-700: darken($warning-500, 16%);
+$warning-opacity-16: rgba($warning-500, 0.16);
+
+/* info (blue) */
+$info-500: $blue;
+$info-600: darken($info-500, 8%);
+$info-700: darken($info-500, 16%);
+$info-opacity-8: rgba($info-500, 0.08);

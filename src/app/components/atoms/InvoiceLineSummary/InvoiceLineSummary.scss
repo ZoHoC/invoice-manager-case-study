@@ -1,0 +1,53 @@
+@import 'src/styles/index';
+
+.invoice-line-summary {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  background-color: $white;
+  border-radius: 12px;
+  border: 1px solid $border-color;
+  box-shadow: $box-shadow;
+  font-family: $font-family-primary;
+
+
+  &__info {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 16px;
+    color: $primary-500;
+  }
+
+  &__label {
+    font-weight: 600;
+    color: $secondary-500;
+
+    &_danger {
+      color: $danger-500;
+    }
+  }
+
+  &__value {
+    font-weight: 500;
+    color: $primary-500;
+  }
+
+  &__no-records {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    align-items: center;
+    height: 150px;
+    text-align: center;
+  }
+
+  &__text {
+    margin: 0;
+    font-style: italic;
+    color: $gray;
+  }
+}

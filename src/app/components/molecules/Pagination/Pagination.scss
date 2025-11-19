@@ -1,0 +1,48 @@
+@import 'src/styles/index';
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  .pagination__item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: $white;
+    border: 1px solid $primary-500;
+    cursor: pointer;
+    color: $primary-500;
+    min-width: 28px;
+    height: 28px;
+    font-size: 13px;
+    line-height: 123%;
+    border-radius: 4px;
+    padding: 4px;
+    @include disable-user-select;
+
+    &:hover {
+      background-color: $info-opacity-8;
+    }
+
+    &:disabled {
+      cursor: default;
+      pointer-events: none;
+      background-color: $primary-opacity-16;
+    }
+
+    &_is-active {
+      background-color: $primary-500;
+      color: $white;
+      pointer-events: none;
+
+      &:hover {
+        background-color: $primary-700;
+      }
+    }
+
+    &_control_text {
+      padding: 0 10px;
+    }
+  }
+}

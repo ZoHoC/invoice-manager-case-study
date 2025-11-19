@@ -1,0 +1,75 @@
+@import 'src/styles/index';
+
+
+.toast-card {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid $border-color;
+  width: max-content;
+  border-radius: 8px;
+  background-color: $white;
+
+  box-shadow: $box-shadow;
+
+  svg {
+    width: 24px;
+    height: 24px;
+    color: $black;
+  }
+
+  &_success {
+    border: 1px solid $success-500;
+
+    svg {
+      color: $success-500;
+    }
+  }
+
+  &_error {
+    border: 1px solid $danger-500;
+
+    svg {
+      color: $danger-500;
+    }
+  }
+
+  &_enter {
+    animation: toastEnter 0.25s ease forwards;
+  }
+
+  &_leave {
+    animation: toastLeave 0.2s ease forwards;
+  }
+
+  &__title {
+    font-family: $font-family-primary;
+    font-size: 20px;
+    color: $primary-500;
+  }
+}
+
+@keyframes toastEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(50px) scale(0.6);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes toastLeave {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(50px) scale(0.6);
+  }
+}

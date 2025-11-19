@@ -1,0 +1,20 @@
+@import 'src/styles/index';
+
+.global-error-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  height: 100vh;
+  font-family: $font-family-primary;
+
+  &__title {
+    font-size: 32px;
+  }
+
+  &__message {
+    font-size: 24px;
+    color: $secondary-500;
+  }
+}

@@ -1,0 +1,132 @@
+@import 'src/styles/index';
+
+.table {
+  display: flex;
+  flex-flow: column;
+  gap: 12px;
+  background-color: $white;
+  border-radius: 6px;
+  font-family: $font-family-primary;
+
+  &__table {
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+
+  &__page-size-wrapper {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  &__page-size-select {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-family: $font-family-primary;
+    font-size: 16px;
+  }
+
+  &__select {
+    width: 100px;
+  }
+
+  &__no-records-message {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border: 1px solid $border-color;
+    height: 200px;
+    font-size: 20px;
+    font-weight: 500;
+    color: $primary-500;
+
+  }
+
+  &__row {
+    &:first-child {
+      .table__cell {
+        border-top: 1px solid $border-color;
+      }
+    }
+
+    &:hover {
+      background-color: $info-opacity-8;
+    }
+
+    &:first-child .table__cell:first-child {
+      border-top-left-radius: 4px;
+    }
+
+    &:first-child .table__cell:last-child {
+      border-top-right-radius: 4px;
+    }
+
+    &:last-child:not(.table__row_header) .table__cell:first-child {
+      border-bottom-left-radius: 4px;
+    }
+
+    &:last-child:not(.table__row_header) .table__cell:last-child {
+      border-bottom-right-radius: 4px;
+    }
+
+    &_is-clickable {
+      cursor: pointer;
+    }
+  }
+
+  &__cell {
+    font-family: $font-family-primary;
+    font-size: 13px;
+    line-height: 147%;
+    color: $secondary-500;
+    text-align: left;
+    height: 48px;
+    padding: 0 20px;
+    overflow: hidden;
+    border-bottom: 1px solid $border-color;
+    @include disable-user-select;
+
+
+    &:first-child {
+      border-left: 1px solid $border-color;
+    }
+
+    &:last-child {
+      border-right: 1px solid $border-color;
+    }
+
+    &#{&}_header {
+      height: 47px;
+      font-weight: 500;
+      color: $primary-500;
+      text-transform: uppercase;
+      line-height: normal;
+      border-top: 1px solid $border-color;
+    }
+  }
+
+  &__pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__pagination-text {
+    color: $primary-500;
+    font-size: 14px;
+    padding: 12px;
+    border: 1px solid $border-color;
+    font-family: $font-family-primary;
+    border-radius: 4px;
+  }
+
+  &__records-count {
+    display: flex;
+  }
+
+  &__pagination-wrapper {
+    margin-left: auto;
+  }
+}
